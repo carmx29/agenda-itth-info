@@ -1,0 +1,161 @@
+/* Variables de colores institucionales ITTH / TecNM */
+:root {
+  --guinda-itth: #611232;
+  --azul-tecnm: #1b396a;
+  --dorado-acento: #b38e5d;
+  --fondo-suave: #f4f6f9;
+  --texto-oscuro: #2c3e50;
+  --blanco: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--fondo-suave);
+  color: var(--texto-oscuro);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- NUEVO: Encabezado superior moderno --- */
+header {
+  background: linear-gradient(135deg, var(--guinda-itth) 0%, var(--azul-tecnm) 100%);
+  color: var(--blanco);
+  text-align: center;
+  padding: 2.8rem 1.5rem;
+  border-bottom: 5px solid var(--dorado-acento);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Barra de navegación opcional dentro del header */
+header nav {
+  margin-top: 1.2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+header nav a {
+  color: var(--blanco);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.45rem 1.1rem;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+header nav a:hover {
+  background: var(--dorado-acento);
+}
+
+/* Contenedor principal */
+main, .contenedor-principal {
+  max-width: 1050px;
+  margin: 2rem auto;
+  padding: 0 1.2rem;
+}
+
+/* Tarjetas para cada <section> */
+section {
+  background: var(--blanco);
+  border-radius: 12px;
+  padding: 1.8rem 2rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  border-top: 4px solid var(--guinda-itth);
+}
+
+section h2 {
+  color: var(--azul-tecnm);
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #eaecef;
+}
+
+section p {
+  font-size: 1.05rem;
+  text-align: justify;
+  margin-bottom: 0;
+}
+
+/* Cuadrícula 2x2 para las 4 capturas */
+.galeria-capturas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+}
+
+.captura-card {
+  background: #fafafa;
+  border: 1px solid #e1e4e8;
+  border-radius: 10px;
+  margin: 0;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.captura-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.captura-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+.captura-card figcaption {
+  padding: 0.85rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--guinda-itth);
+  text-align: center;
+  background: var(--blanco);
+}
+
+/* Pie de página */
+footer {
+  background-color: var(--azul-tecnm);
+  color: var(--blanco);
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+/* Responsivo para celulares */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.7rem;
+  }
+  .galeria-capturas {
+    grid-template-columns: 1fr;
+  }
+}
